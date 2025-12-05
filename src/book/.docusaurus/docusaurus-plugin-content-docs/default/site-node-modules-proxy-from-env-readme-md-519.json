@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/proxy-from-env/README",
+  "title": "proxy-from-env",
+  "description": "Build Status",
+  "source": "@site/node_modules/proxy-from-env/README.md",
+  "sourceDirName": "node_modules/proxy-from-env",
+  "slug": "/node_modules/proxy-from-env/",
+  "permalink": "/docs/node_modules/proxy-from-env/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/proxy-from-env/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

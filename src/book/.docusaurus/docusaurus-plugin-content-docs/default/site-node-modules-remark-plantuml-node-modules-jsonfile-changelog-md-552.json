@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/jsonfile/CHANGELOG",
+  "title": "CHANGELOG",
+  "description": "4.0.0 / 2017-07-12",
+  "source": "@site/node_modules/remark-plantuml/node_modules/jsonfile/CHANGELOG.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/jsonfile",
+  "slug": "/node_modules/remark-plantuml/node_modules/jsonfile/CHANGELOG",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/jsonfile/CHANGELOG",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/jsonfile/CHANGELOG.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

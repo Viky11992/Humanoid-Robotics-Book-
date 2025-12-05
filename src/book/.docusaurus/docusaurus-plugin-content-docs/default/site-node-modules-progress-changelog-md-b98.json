@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/progress/CHANGELOG",
+  "title": "2.0.0 / 2017-04-04",
+  "description": "* Fix: check before using stream.clearLine to prevent crash in Docker",
+  "source": "@site/node_modules/progress/CHANGELOG.md",
+  "sourceDirName": "node_modules/progress",
+  "slug": "/node_modules/progress/CHANGELOG",
+  "permalink": "/docs/node_modules/progress/CHANGELOG",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/progress/CHANGELOG.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

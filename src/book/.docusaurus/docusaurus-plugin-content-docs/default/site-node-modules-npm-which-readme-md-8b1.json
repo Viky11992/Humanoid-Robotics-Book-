@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/npm-which/Readme",
+  "title": "npm-which",
+  "description": "Locate a program or locally installed node module executable",
+  "source": "@site/node_modules/npm-which/Readme.md",
+  "sourceDirName": "node_modules/npm-which",
+  "slug": "/node_modules/npm-which/",
+  "permalink": "/docs/node_modules/npm-which/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/npm-which/Readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

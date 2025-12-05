@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/CHANGELOG",
+  "title": "Changelog",
+  "description": "All notable changes to this project will be documented in this file.",
+  "source": "@site/node_modules/remark-mermaid/CHANGELOG.md",
+  "sourceDirName": "node_modules/remark-mermaid",
+  "slug": "/node_modules/remark-mermaid/CHANGELOG",
+  "permalink": "/docs/node_modules/remark-mermaid/CHANGELOG",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/CHANGELOG.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

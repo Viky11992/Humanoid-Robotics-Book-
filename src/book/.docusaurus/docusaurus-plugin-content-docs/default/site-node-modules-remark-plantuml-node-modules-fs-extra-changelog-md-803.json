@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/CHANGELOG",
+  "title": "CHANGELOG",
+  "description": "4.0.3 / 2017-12-05",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/CHANGELOG.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/CHANGELOG",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/CHANGELOG",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/CHANGELOG.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

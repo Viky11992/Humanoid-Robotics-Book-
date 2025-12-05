@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/inflight/README",
+  "title": "inflight",
+  "description": "Add callbacks to requests in flight to avoid async duplication",
+  "source": "@site/node_modules/inflight/README.md",
+  "sourceDirName": "node_modules/inflight",
+  "slug": "/node_modules/inflight/",
+  "permalink": "/docs/node_modules/inflight/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/inflight/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

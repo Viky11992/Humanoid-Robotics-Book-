@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/https-proxy-agent/History",
+  "title": "2.2.0 / 2018-03-03",
+  "description": "* Add \"engines\" to package.json - requires Node.js >= 4.5.0",
+  "source": "@site/node_modules/https-proxy-agent/History.md",
+  "sourceDirName": "node_modules/https-proxy-agent",
+  "slug": "/node_modules/https-proxy-agent/History",
+  "permalink": "/docs/node_modules/https-proxy-agent/History",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/https-proxy-agent/History.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/tmp/README",
+  "title": "Tmp",
+  "description": "A simple temporary file and directory creator for node.js.",
+  "source": "@site/node_modules/tmp/README.md",
+  "sourceDirName": "node_modules/tmp",
+  "slug": "/node_modules/tmp/",
+  "permalink": "/docs/node_modules/tmp/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/tmp/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

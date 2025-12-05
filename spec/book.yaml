@@ -1,0 +1,10 @@
+# Book Content Specification
+
+# Placeholder for initial book structure
+preface:
+  title: "Preface"
+  description: "Introduction to the book and humanoid robotics."
+chapters:
+  - chapter_id: "chapter-01"
+    title: "Basic Robotics Concepts"
+    description: "Fundamental concepts in robotics, including kinematics and dynamics."

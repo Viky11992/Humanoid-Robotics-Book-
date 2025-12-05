@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/plantuml-encoder/README",
+  "title": "plantuml-encoder",
+  "description": "PlantUML encoder for browsers and Node.js.",
+  "source": "@site/node_modules/plantuml-encoder/README.md",
+  "sourceDirName": "node_modules/plantuml-encoder",
+  "slug": "/node_modules/plantuml-encoder/",
+  "permalink": "/docs/node_modules/plantuml-encoder/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/plantuml-encoder/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/async-limiter/readme",
+  "title": "Async-Limiter",
+  "description": "A module for limiting concurrent asynchronous actions in flight. Forked from queue.",
+  "source": "@site/node_modules/async-limiter/readme.md",
+  "sourceDirName": "node_modules/async-limiter",
+  "slug": "/node_modules/async-limiter/",
+  "permalink": "/docs/node_modules/async-limiter/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/async-limiter/readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

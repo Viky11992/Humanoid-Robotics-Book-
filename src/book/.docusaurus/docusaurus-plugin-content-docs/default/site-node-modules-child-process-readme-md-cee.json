@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/child_process/README",
+  "title": "Security holding package",
+  "description": "This package name is not currently in use, but was formerly occupied",
+  "source": "@site/node_modules/child_process/README.md",
+  "sourceDirName": "node_modules/child_process",
+  "slug": "/node_modules/child_process/",
+  "permalink": "/docs/node_modules/child_process/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/child_process/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

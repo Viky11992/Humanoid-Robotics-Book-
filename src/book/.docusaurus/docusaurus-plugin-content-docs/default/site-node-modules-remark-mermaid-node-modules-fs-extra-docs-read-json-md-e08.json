@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/readJson",
+  "title": "readJson(file, [options, callback])",
+  "description": "Reads a JSON file and then parses it into an object. options are the same",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/readJson.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/readJson",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/readJson",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/readJson.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

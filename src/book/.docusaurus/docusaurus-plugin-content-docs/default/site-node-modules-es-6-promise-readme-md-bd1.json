@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/es6-promise/README",
+  "title": "ES6-Promise (subset of [rsvp.js](https://github.com/tildeio/rsvp.js)) [![Build Status](https://travis-ci.org/stefanpenner/es6-promise.svg?branch=master)](https://travis-ci.org/stefanpenner/es6-promise)",
+  "description": "This is a polyfill of the ES6 Promise. The implementation is a subset of rsvp.js extracted by @jakearchibald, if you're wanting extra features and more debugging options, check out the full library.",
+  "source": "@site/node_modules/es6-promise/README.md",
+  "sourceDirName": "node_modules/es6-promise",
+  "slug": "/node_modules/es6-promise/",
+  "permalink": "/docs/node_modules/es6-promise/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/es6-promise/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

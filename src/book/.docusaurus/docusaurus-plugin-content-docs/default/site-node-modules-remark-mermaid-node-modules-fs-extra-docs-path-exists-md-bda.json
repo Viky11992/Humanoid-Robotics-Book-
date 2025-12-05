@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/pathExists",
+  "title": "pathExists(file[, callback])",
+  "description": "Test whether or not the given path exists by checking with the file system. Like fs.exists, but with a normal callback signature (err, exists). Uses fs.access under the hood.",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/pathExists.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/pathExists",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/pathExists",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/pathExists.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

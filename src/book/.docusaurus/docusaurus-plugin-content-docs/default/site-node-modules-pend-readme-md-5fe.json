@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/pend/README",
+  "title": "Pend",
+  "description": "Dead-simple optimistic async helper.",
+  "source": "@site/node_modules/pend/README.md",
+  "sourceDirName": "node_modules/pend",
+  "slug": "/node_modules/pend/",
+  "permalink": "/docs/node_modules/pend/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/pend/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

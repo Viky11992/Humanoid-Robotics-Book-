@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureSymlink",
+  "title": "ensureSymlink(srcpath, dstpath, [type, callback])",
+  "description": "Ensures that the symlink exists. If the directory structure does not exist, it is created.",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureSymlink.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureSymlink",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureSymlink",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureSymlink.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

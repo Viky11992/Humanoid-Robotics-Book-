@@ -1,0 +1,2 @@
+source: 'spec/book.yaml'
+output: 'docs/'

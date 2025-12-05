@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/puppeteer/node_modules/mime/README",
+  "title": "README",
+  "description": "<!--",
+  "source": "@site/node_modules/puppeteer/node_modules/mime/README.md",
+  "sourceDirName": "node_modules/puppeteer/node_modules/mime",
+  "slug": "/node_modules/puppeteer/node_modules/mime/",
+  "permalink": "/docs/node_modules/puppeteer/node_modules/mime/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/puppeteer/node_modules/mime/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

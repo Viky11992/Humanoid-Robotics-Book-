@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureLink-sync",
+  "title": "ensureLinkSync(srcpath, dstpath)",
+  "description": "Ensures that the link exists. If the directory structure does not exist, it is created.",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureLink-sync.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureLink-sync",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureLink-sync",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/ensureLink-sync.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/puppeteer/CONTRIBUTING",
+  "title": "CONTRIBUTING",
+  "description": "- How to Contribute",
+  "source": "@site/node_modules/puppeteer/CONTRIBUTING.md",
+  "sourceDirName": "node_modules/puppeteer",
+  "slug": "/node_modules/puppeteer/CONTRIBUTING",
+  "permalink": "/docs/node_modules/puppeteer/CONTRIBUTING",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/puppeteer/CONTRIBUTING.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

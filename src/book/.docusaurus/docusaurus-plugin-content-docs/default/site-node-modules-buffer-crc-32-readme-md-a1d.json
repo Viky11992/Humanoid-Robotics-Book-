@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/buffer-crc32/README",
+  "title": "buffer-crc32",
+  "description": "Build Status",
+  "source": "@site/node_modules/buffer-crc32/README.md",
+  "sourceDirName": "node_modules/buffer-crc32",
+  "slug": "/node_modules/buffer-crc32/",
+  "permalink": "/docs/node_modules/buffer-crc32/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/buffer-crc32/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

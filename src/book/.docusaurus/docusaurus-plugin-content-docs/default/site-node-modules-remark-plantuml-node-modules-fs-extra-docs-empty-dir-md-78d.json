@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/emptyDir",
+  "title": "emptyDir(dir, [callback])",
+  "description": "Ensures that a directory is empty. Deletes directory contents if the directory is not empty. If the directory does not exist, it is created. The directory itself is not deleted.",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/emptyDir.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/emptyDir",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/emptyDir",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/emptyDir.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

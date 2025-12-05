@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/readJson-sync",
+  "title": "readJsonSync(file, [options])",
+  "description": "Reads a JSON file and then parses it into an object. options are the same",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/readJson-sync.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/readJson-sync",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/readJson-sync",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/readJson-sync.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

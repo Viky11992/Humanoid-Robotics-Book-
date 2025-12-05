@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/outputJson",
+  "title": "outputJson(file, object, [options, callback])",
+  "description": "Almost the same as writeJson, except that if the directory does not exist, it's created.",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputJson.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputJson",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputJson",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputJson.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

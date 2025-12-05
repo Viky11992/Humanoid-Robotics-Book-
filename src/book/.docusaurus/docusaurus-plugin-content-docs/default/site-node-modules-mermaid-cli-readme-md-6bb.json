@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/mermaid.cli/README",
+  "title": "mermaid.cli",
+  "description": "Command-line interface for mermaid.",
+  "source": "@site/node_modules/mermaid.cli/README.md",
+  "sourceDirName": "node_modules/mermaid.cli",
+  "slug": "/node_modules/mermaid.cli/",
+  "permalink": "/docs/node_modules/mermaid.cli/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/mermaid.cli/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

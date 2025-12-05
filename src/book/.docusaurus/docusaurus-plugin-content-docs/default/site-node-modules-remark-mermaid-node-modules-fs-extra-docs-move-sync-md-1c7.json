@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/move-sync",
+  "title": "moveSync(src, dest, [options])",
+  "description": "Moves a file or directory, even across devices.",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/move-sync.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/move-sync",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/move-sync",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/move-sync.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

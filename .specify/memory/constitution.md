@@ -1,55 +1,101 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: N/A (initial creation) -> 1.0.0
+Modified principles: N/A
+Added sections: Governance
+Removed sections: N/A
+Templates requiring updates:
+  .specify/templates/plan-template.md: ✅ updated
+  .specify/templates/spec-template.md: ✅ updated
+  .specify/templates/tasks-template.md: ✅ updated
+  .specify/templates/commands/sp.constitution.md: ✅ updated
+  .specify/templates/commands/sp.plan.md: ✅ updated
+  .specify/templates/commands/sp.specify.md: ✅ updated
+  .specify/templates/commands/sp.tasks.md: ✅ updated
+  .specify/templates/commands/sp.phr.md: ✅ updated
+  .specify/templates/phr-template.prompt.md: ✅ updated
+Follow-up TODOs: N/A
+-->
+# Project Constitution: Humanoid Robotics
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+100% Spec-Driven Development
+→ The entire book is generated from a single source-of-truth specification YAML/JSON living in /spec/ using Spec-Kit Plus.
+→ No markdown file is ever written or edited by hand – all content is emitted by Spec-Kit Plus + Claude Code agents.
+Claude Code as Primary Author
+→ Every chapter, code example, diagram description, and quiz is produced by reusable Claude Code subagents.
+→ Human role is reduced to curating the spec and reviewing agent output.
+Zero-Touch Deployment
+→ One command (npm run build && npm run deploy) publishes the fully static book to GitHub Pages.
+→ No Vercel, Netlify, or paid hosting allowed – must work on free GitHub Pages forever.
+Instant Reproducibility
+→ Any learner can fork the repo and have an identical running book in ≤ 3 minutes on any machine with Node.js ≥ 20.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Key Standards
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+Spec-Kit Plus Compliance
+→ Repository must contain /spec/book.yaml (or .json) that fully describes table of contents, chapter metadata, difficulty tags, hardware tags, and learning outcomes.
+→ All markdown files are under /docs/ and are git-ignored in favor of being generated in CI via spec-kit-plus generate.
+→ Build pipeline: spec-kit-plus generate → docusaurus build → gh-pages deploy.
+Claude Code Agent Architecture
+→ Minimum 7 dedicated, reusable subagents committed under /agents/:
+chapter-writer-agent
+ros2-code-agent
+urdf-agent
+isaac-sim-agent
+vla-agent
+quiz-generator-agent
+diagram-description-agent
+→ Each agent must be callable independently and produce valid output on first try ≥ 90% of the time.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Docusaurus Standards
+→ Version: Docusaurus 3.5+ with classic preset
+→ Theme: default + custom CSS only for Urdu right-to-left support
+→ Plugins used: @docusaurus/plugin-content-docs, plugin-ideal-image, remark-math, rehype-katex
+→ Full-text search enabled via Algolia DocSearch (free tier) or built-in search
+Code & Asset Rules
+→ Every code block is testable: ROS 2 examples run in CI via Docker, Python examples run via Pyodide/WebAssembly in-browser playground.
+→ All diagrams are generated from text descriptions using Claude + Mermaid or PlantUML.
+→ 3D robot previews use embedded GLTF/USD viewers (modelviewer.dev).
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Constraints
 
-### [PRINCIPLE_6_NAME]
+Repository size after build ≤ 400 MB (fits free GitHub + Qdrant tier)
+npm run build must complete in ≤ 10 minutes on GitHub Actions free runner
+No paid Claude Code / OpenAI usage during build (must fall back to local/offline-capable agents or cached outputs)
+All dependencies pinned in package-lock.json and spec-kit-plus version locked
+Generated book must render perfectly on mobile devices and in Urdu RTL mode
 
+## Success Criteria (Strictly Verifiable)
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+ Repository contains working spec/book.yaml that fully drives content
+spec-kit-plus generate produces the entire /docs/ tree without errors
+ At least 7 Claude Code subagents are committed and demonstrated in /agents/
+npm ci && npm run build passes in GitHub Actions with zero failures
+ Final site is live at <username>.github.io/<repo-name> within 60 seconds of push to main
+ Visiting any chapter shows “Generated by Spec-Kit Plus + Claude Code” footer with exact git commit hash
+ Forking and running the book locally works for any learner with zero configuration
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+**CONSTITUTION_VERSION**: 1.0.0
+**RATIFICATION_DATE**: 2025-12-05
+**LAST_AMENDED_DATE**: 2025-12-05
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Amendment Procedure
+
+Amendments to this constitution follow semantic versioning rules:
+
+- **MAJOR**: Backward incompatible governance/principle removals or redefinitions. Requires a supermajority vote (75%) of core contributors.
+- **MINOR**: New principle/section added or materially expanded guidance. Requires a majority vote (50%) of core contributors.
+- **PATCH**: Clarifications, wording, typo fixes, non-semantic refinements. Can be approved by any core contributor.
+
+All proposed amendments must be reviewed and approved by the core contributor team.
+
+### Versioning Policy
+
+The constitution version is managed via semantic versioning (MAJOR.MINOR.PATCH). Each change, no matter how small, results in a version bump. The version is updated in the `CONSTITUTION_VERSION` field within this document.
+
+### Compliance Review
+
+This constitution will be reviewed annually by the core contributor team to ensure its continued relevance and adherence to project goals. Adherence to its principles is mandatory for all contributors.

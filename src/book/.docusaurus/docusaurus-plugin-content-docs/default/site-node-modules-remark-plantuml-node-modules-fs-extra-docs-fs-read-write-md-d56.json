@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/fs-read-write",
+  "title": "About fs.read() & fs.write()",
+  "description": "fs.read() & fs.write() are different from other fs methods in that their callbacks are called with 3 arguments instead of the usual 2 arguments.",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/fs-read-write.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/fs-read-write",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/fs-read-write",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/fs-read-write.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

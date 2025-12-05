@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/concat-stream/readme",
+  "title": "concat-stream",
+  "description": "Writable stream that concatenates all the data from a stream and calls a callback with the result. Use this when you want to collect all the data from a stream into a single buffer.",
+  "source": "@site/node_modules/concat-stream/readme.md",
+  "sourceDirName": "node_modules/concat-stream",
+  "slug": "/node_modules/concat-stream/",
+  "permalink": "/docs/node_modules/concat-stream/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/concat-stream/readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

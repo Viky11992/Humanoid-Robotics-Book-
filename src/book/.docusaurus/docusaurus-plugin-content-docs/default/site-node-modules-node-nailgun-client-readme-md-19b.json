@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/node-nailgun-client/README",
+  "title": "node-nailgun-client",
+  "description": "A Node.js Nailgun client API and CLI.",
+  "source": "@site/node_modules/node-nailgun-client/README.md",
+  "sourceDirName": "node_modules/node-nailgun-client",
+  "slug": "/node_modules/node-nailgun-client/",
+  "permalink": "/docs/node_modules/node-nailgun-client/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/node-nailgun-client/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

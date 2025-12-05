@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/glob/README",
+  "title": "Glob",
+  "description": "Match files using the patterns the shell uses, like stars and stuff.",
+  "source": "@site/node_modules/glob/README.md",
+  "sourceDirName": "node_modules/glob",
+  "slug": "/node_modules/glob/",
+  "permalink": "/docs/node_modules/glob/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/glob/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

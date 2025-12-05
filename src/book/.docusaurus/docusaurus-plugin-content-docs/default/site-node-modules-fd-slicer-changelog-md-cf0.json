@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/fd-slicer/CHANGELOG",
+  "title": "CHANGELOG",
+  "description": "1.0.1",
+  "source": "@site/node_modules/fd-slicer/CHANGELOG.md",
+  "sourceDirName": "node_modules/fd-slicer",
+  "slug": "/node_modules/fd-slicer/CHANGELOG",
+  "permalink": "/docs/node_modules/fd-slicer/CHANGELOG",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/fd-slicer/CHANGELOG.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

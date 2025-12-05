@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/agent-base/History",
+  "title": "4.2.0 / 2018-01-15",
+  "description": "* Add support for returning an http.Agent instance",
+  "source": "@site/node_modules/agent-base/History.md",
+  "sourceDirName": "node_modules/agent-base",
+  "slug": "/node_modules/agent-base/History",
+  "permalink": "/docs/node_modules/agent-base/History",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/agent-base/History.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

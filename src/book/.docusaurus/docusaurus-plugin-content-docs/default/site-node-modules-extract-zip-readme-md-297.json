@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/extract-zip/readme",
+  "title": "extract-zip",
+  "description": "Unzip written in pure JavaScript. Extracts a zip into a directory. Available as a library or a command line program.",
+  "source": "@site/node_modules/extract-zip/readme.md",
+  "sourceDirName": "node_modules/extract-zip",
+  "slug": "/node_modules/extract-zip/",
+  "permalink": "/docs/node_modules/extract-zip/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/extract-zip/readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

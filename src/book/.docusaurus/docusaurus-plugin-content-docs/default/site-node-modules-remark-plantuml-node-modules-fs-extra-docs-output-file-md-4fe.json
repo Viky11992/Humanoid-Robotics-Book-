@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/outputFile",
+  "title": "outputFile(file, data, [options, callback])",
+  "description": "Almost the same as writeFile (i.e. it overwrites), except that if the parent directory does not exist, it's created. file must be a file path (a buffer or a file descriptor is not allowed). options are what you'd pass to fs.writeFile().",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputFile.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputFile",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputFile",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/outputFile.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/yauzl/README",
+  "title": "yauzl",
+  "description": "Build Status",
+  "source": "@site/node_modules/yauzl/README.md",
+  "sourceDirName": "node_modules/yauzl",
+  "slug": "/node_modules/yauzl/",
+  "permalink": "/docs/node_modules/yauzl/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/yauzl/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

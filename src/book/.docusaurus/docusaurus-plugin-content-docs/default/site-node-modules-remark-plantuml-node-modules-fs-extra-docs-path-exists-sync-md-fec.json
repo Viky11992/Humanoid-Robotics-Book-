@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/node_modules/fs-extra/docs/pathExists-sync",
+  "title": "pathExistsSync(file)",
+  "description": "An alias for fs.existsSync(), created for consistency with pathExists().",
+  "source": "@site/node_modules/remark-plantuml/node_modules/fs-extra/docs/pathExists-sync.md",
+  "sourceDirName": "node_modules/remark-plantuml/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-plantuml/node_modules/fs-extra/docs/pathExists-sync",
+  "permalink": "/docs/node_modules/remark-plantuml/node_modules/fs-extra/docs/pathExists-sync",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/node_modules/fs-extra/docs/pathExists-sync.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

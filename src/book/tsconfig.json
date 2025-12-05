@@ -1,0 +1,14 @@
+{
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@site/*": ["./src/*"]
+    },
+    "strict": false
+  },
+  "include": [
+    "src/**/*",
+    "src/theme/**/*"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/npm-path/Readme",
+  "title": "npm-path",
+  "description": "Get a PATH containing locally installed module executables.",
+  "source": "@site/node_modules/npm-path/Readme.md",
+  "sourceDirName": "node_modules/npm-path",
+  "slug": "/node_modules/npm-path/",
+  "permalink": "/docs/node_modules/npm-path/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/npm-path/Readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/progress/Readme",
+  "title": "Readme",
+  "description": "Flexible ascii progress bar.",
+  "source": "@site/node_modules/progress/Readme.md",
+  "sourceDirName": "node_modules/progress",
+  "slug": "/node_modules/progress/",
+  "permalink": "/docs/node_modules/progress/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/progress/Readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

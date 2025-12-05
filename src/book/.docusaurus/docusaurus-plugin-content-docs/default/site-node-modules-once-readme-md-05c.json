@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/once/README",
+  "title": "once",
+  "description": "Only call a function once.",
+  "source": "@site/node_modules/once/README.md",
+  "sourceDirName": "node_modules/once",
+  "slug": "/node_modules/once/",
+  "permalink": "/docs/node_modules/once/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/once/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

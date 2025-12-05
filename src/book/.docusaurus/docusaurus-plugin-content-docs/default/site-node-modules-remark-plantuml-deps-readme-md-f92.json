@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-plantuml/deps/README",
+  "title": "Dependencies",
+  "description": "Files in this folder will be third party dependencies^1^ where the distribution rights and/or inclusion rights are more or less clear. A changelog will be kept in this file to ensure that permissions are respected and that versioning is kept up to date.",
+  "source": "@site/node_modules/remark-plantuml/deps/README.md",
+  "sourceDirName": "node_modules/remark-plantuml/deps",
+  "slug": "/node_modules/remark-plantuml/deps/",
+  "permalink": "/docs/node_modules/remark-plantuml/deps/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-plantuml/deps/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

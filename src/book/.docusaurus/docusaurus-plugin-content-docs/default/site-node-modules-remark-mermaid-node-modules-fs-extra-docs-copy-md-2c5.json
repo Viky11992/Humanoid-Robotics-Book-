@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/remark-mermaid/node_modules/fs-extra/docs/copy",
+  "title": "copy(src, dest, [options, callback])",
+  "description": "Copy a file or directory. The directory can have contents. Like cp -r.",
+  "source": "@site/node_modules/remark-mermaid/node_modules/fs-extra/docs/copy.md",
+  "sourceDirName": "node_modules/remark-mermaid/node_modules/fs-extra/docs",
+  "slug": "/node_modules/remark-mermaid/node_modules/fs-extra/docs/copy",
+  "permalink": "/docs/node_modules/remark-mermaid/node_modules/fs-extra/docs/copy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/remark-mermaid/node_modules/fs-extra/docs/copy.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

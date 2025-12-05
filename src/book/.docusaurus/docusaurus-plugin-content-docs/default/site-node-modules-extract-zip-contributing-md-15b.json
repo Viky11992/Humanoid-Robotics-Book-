@@ -1,0 +1,15 @@
+{
+  "id": "node_modules/extract-zip/CONTRIBUTING",
+  "title": "CONTRIBUTING",
+  "description": "Before potentially wasting your time by making major, opinionated changes to this codebase please feel free to open a discussion repos in the Issues section of the repository. Outline your proposed idea and seek feedback from the maintainer first before implementing major features.",
+  "source": "@site/node_modules/extract-zip/CONTRIBUTING.md",
+  "sourceDirName": "node_modules/extract-zip",
+  "slug": "/node_modules/extract-zip/CONTRIBUTING",
+  "permalink": "/docs/node_modules/extract-zip/CONTRIBUTING",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/node_modules/extract-zip/CONTRIBUTING.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}
